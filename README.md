@@ -55,7 +55,7 @@ https://vidcore.org
 
 Player:
 
-https://vidcore.created.app
+https://vidcore.org
 
 ---
 
